@@ -76,6 +76,10 @@
   <br/><br/>
 
   <img src="https://streak-stats.demolab.com?user=HayreKhan750&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" width="700" alt="GitHub Streak"/>
+  
+ <br/><br/>
+ 
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=HayreKhan750&theme=tokyo-night&hide_border=true&area=true&count_private=true" width="700" alt="Activity Graph"/>
 
 </div>
 
