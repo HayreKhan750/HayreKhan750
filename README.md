@@ -64,11 +64,15 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HayreKhan750&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" height="165" alt="Hayredin's GitHub Stats"/>
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HayreKhan750&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&count_private=true" height="165" alt="Top Languages"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HayreKhan750&theme=tokyonight" width="700" alt="Profile Summary"/>
 
-  <br/><br/>
+  <br/>
+
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=HayreKhan750&theme=tokyonight" height="165" alt="Stats"/>
+  &nbsp;
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=HayreKhan750&theme=tokyonight" height="165" alt="Top Languages"/>
+
+  <br/>
 
   <img src="https://streak-stats.demolab.com?user=HayreKhan750&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" width="700" alt="GitHub Streak"/>
 </div>
